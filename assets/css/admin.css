@@ -1,0 +1,1212 @@
+.escf-fields {
+	display: flex;
+	flex-wrap: wrap;
+}
+
+.escf-field {
+	flex: 1 1 100%;
+	box-sizing: border-box;
+	padding: 8px 16px 12px 0;
+}
+
+.escf-field.escf-hidden {
+	display: none;
+}
+
+.escf-label {
+	display: block;
+	font-weight: 600;
+	margin-bottom: 4px;
+}
+
+.escf-required {
+	color: #b32d2e;
+}
+
+.escf-field .description {
+	margin: 0 0 6px;
+}
+
+.escf-field--error > .escf-input > input,
+.escf-field--error > .escf-input > textarea,
+.escf-field--error > .escf-input > select {
+	border-color: #b32d2e;
+}
+
+/* Containers flag the whole block, not every input inside it; the message names the row. */
+.escf-field--repeater.escf-field--error > .escf-input,
+.escf-field--flexible_content.escf-field--error > .escf-input,
+.escf-field--clone.escf-field--error > .escf-input,
+.escf-field--gallery.escf-field--error > .escf-input {
+	border-left: 3px solid #b32d2e;
+	padding-left: 8px;
+}
+
+.escf-error {
+	color: #b32d2e;
+	margin: 4px 0 0;
+}
+
+.escf-choices label {
+	display: block;
+	margin-bottom: 4px;
+}
+
+.escf-choices--horizontal label {
+	display: inline-block;
+	margin-right: 16px;
+}
+
+.escf-media-preview img {
+	display: block;
+	max-width: 150px;
+	height: auto;
+	margin-bottom: 8px;
+}
+
+.escf-media-preview:empty {
+	display: none;
+}
+
+.escf-media .escf-media-remove {
+	display: none;
+	color: #b32d2e;
+}
+
+.escf-media.has-value .escf-media-remove {
+	display: inline;
+}
+
+.escf-range-value {
+	margin-left: 8px;
+	font-weight: 600;
+}
+
+/* Repeater, flexible content, clone */
+
+.escf-rows-field .escf-rows {
+	margin-bottom: 8px;
+}
+
+.escf-row {
+	border: 1px solid #c3c4c7;
+	background: #fff;
+	margin-bottom: 8px;
+}
+
+.escf-row-bar {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 6px 10px;
+	background: #f6f7f7;
+	border-bottom: 1px solid #dcdcde;
+}
+
+.escf-row-handle {
+	cursor: move;
+	color: #8c8f94;
+}
+
+.escf-row-title {
+	flex: 1 1 auto;
+}
+
+.escf-row-index {
+	color: #6a0572;
+}
+
+.escf-row-actions {
+	display: flex;
+	gap: 12px;
+}
+
+.escf-row-remove {
+	color: #b32d2e;
+}
+
+.escf-row-body {
+	padding: 8px 12px;
+}
+
+.escf-row.is-collapsed .escf-row-body {
+	display: none;
+}
+
+.escf-row.is-collapsed .escf-row-bar {
+	border-bottom: 0;
+}
+
+.escf-row.ui-sortable-helper {
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.escf-rows-footer {
+	margin: 0;
+}
+
+.escf-clone {
+	border-left: 3px solid #6a0572;
+	padding-left: 12px;
+}
+
+/* Gallery */
+
+/* Floats, not flex: jQuery UI sortable only reorders a grid horizontally when the items float. */
+.escf-gallery-items {
+	margin: 0 0 8px;
+	padding: 0;
+	list-style: none;
+	overflow: hidden;
+}
+
+.escf-gallery-items:empty {
+	display: none;
+}
+
+.escf-gallery-item {
+	float: left;
+	position: relative;
+	width: 100px;
+	height: 100px;
+	margin: 0 8px 8px 0;
+	border: 1px solid #c3c4c7;
+	background: #f6f7f7;
+	cursor: move;
+}
+
+.escf-gallery-item img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.escf-gallery-remove {
+	position: absolute;
+	top: 2px;
+	right: 2px;
+	width: 22px;
+	height: 22px;
+	padding: 0;
+	border: 0;
+	border-radius: 50%;
+	background: rgba(0, 0, 0, 0.65);
+	color: #fff;
+	line-height: 22px;
+	cursor: pointer;
+}
+
+.escf-gallery-remove:hover {
+	background: #b32d2e;
+}
+
+/* Gutenberg blocks */
+
+.escf-block-edit {
+	border: 1px solid #c3c4c7;
+	background: #fff;
+	padding: 12px 16px;
+}
+
+.escf-block-title {
+	font-weight: 600;
+	margin-bottom: 8px;
+	color: #6a0572;
+}
+
+.escf-block-errors {
+	margin: 8px 0 0;
+	padding-left: 18px;
+	color: #b32d2e;
+	list-style: disc;
+}
+
+.escf-block-preview {
+	min-height: 24px;
+}
+
+/* The editor iframe has none of WordPress's admin form styles, so the basics are set here. */
+.escf-block-form,
+.escf-block-form input,
+.escf-block-form select,
+.escf-block-form textarea,
+.escf-block-form button {
+	font-size: 13px;
+}
+
+.escf-block-form .widefat,
+.escf-block-form input[type="text"],
+.escf-block-form input[type="url"],
+.escf-block-form input[type="email"],
+.escf-block-form input[type="number"],
+.escf-block-form textarea {
+	width: 100%;
+	box-sizing: border-box;
+	padding: 4px 8px;
+}
+
+.escf-block-form .escf-label {
+	font-size: 13px;
+	font-weight: 600;
+}
+
+/* Tabs, accordions, groups, messages */
+
+.escf-tabs-nav {
+	flex: 1 1 100%;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 2px;
+	margin: 0 0 8px;
+	border-bottom: 1px solid #c3c4c7;
+}
+
+.escf-tab-button {
+	margin: 0 0 -1px;
+	padding: 8px 16px;
+	border: 1px solid transparent;
+	border-radius: 4px 4px 0 0;
+	background: none;
+	color: #50575e;
+	font-size: 13px;
+	cursor: pointer;
+}
+
+.escf-tab-button:hover {
+	color: #1d2327;
+	background: #f6f7f7;
+}
+
+.escf-tab-button.is-active {
+	color: #1d2327;
+	font-weight: 600;
+	background: #fff;
+	border-color: #c3c4c7 #c3c4c7 #fff;
+}
+
+.escf-tab-hidden,
+.escf-accordion-closed {
+	display: none;
+}
+
+.escf-field--accordion {
+	padding: 0;
+	margin-top: 8px;
+}
+
+.escf-accordion-head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	width: 100%;
+	margin-right: 16px;
+	padding: 10px 14px;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	background: #f6f7f7;
+	color: #1d2327;
+	font-size: 13px;
+	font-weight: 600;
+	text-align: left;
+	cursor: pointer;
+}
+
+.escf-accordion-head:hover {
+	background: #f0f0f1;
+}
+
+.escf-accordion-arrow {
+	transition: transform 0.15s;
+}
+
+.escf-field--accordion.is-open .escf-accordion-arrow {
+	transform: rotate(180deg);
+}
+
+.escf-group {
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	padding: 8px 12px;
+	background: #fcfcfc;
+}
+
+.escf-message {
+	padding: 10px 14px;
+	border-left: 3px solid #72aee6;
+	background: #f0f6fc;
+	line-height: 1.5;
+}
+
+.escf-field--message > .escf-label:empty {
+	display: none;
+}
+
+/* Button group */
+
+.escf-button-group {
+	display: inline-flex;
+	flex-wrap: wrap;
+}
+
+.escf-button-group-item {
+	position: relative;
+	margin: 0;
+}
+
+.escf-button-group-item input {
+	position: absolute;
+	opacity: 0;
+	width: 0;
+	height: 0;
+}
+
+.escf-button-group-item span {
+	display: inline-block;
+	padding: 6px 16px;
+	margin-left: -1px;
+	border: 1px solid #8c8f94;
+	background: #fff;
+	color: #2c3338;
+	cursor: pointer;
+	line-height: 1.6;
+}
+
+.escf-button-group-item:first-child span {
+	margin-left: 0;
+	border-radius: 4px 0 0 4px;
+}
+
+.escf-button-group-item:last-child span {
+	border-radius: 0 4px 4px 0;
+}
+
+.escf-button-group-item:only-child span {
+	border-radius: 4px;
+}
+
+.escf-button-group-item:hover span {
+	background: #f6f7f7;
+}
+
+.escf-button-group-item input:checked + span {
+	position: relative;
+	background: #2271b1;
+	border-color: #2271b1;
+	color: #fff;
+}
+
+.escf-button-group-item input:focus-visible + span {
+	outline: 2px solid #2271b1;
+	outline-offset: 2px;
+}
+
+/* Link and map */
+
+.escf-link,
+.escf-map {
+	display: grid;
+	gap: 6px;
+	max-width: 640px;
+}
+
+.escf-map-coords {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	align-items: center;
+}
+
+.escf-map-coords input {
+	flex: 1 1 120px;
+	min-width: 0;
+}
+
+.escf-embed-preview:empty {
+	display: none;
+}
+
+.escf-embed-preview {
+	margin-top: 8px;
+	max-width: 560px;
+}
+
+.escf-embed-preview iframe {
+	max-width: 100%;
+}
+
+/* Post, user, term and relationship pickers */
+
+.escf-picker {
+	position: relative;
+	max-width: 640px;
+}
+
+.escf-picker-chosen {
+	margin: 0 0 6px;
+	padding: 0;
+	list-style: none;
+}
+
+.escf-picker-chosen:empty {
+	display: none;
+}
+
+.escf-picker-item {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin: 0 0 4px;
+	padding: 6px 8px;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	background: #fff;
+}
+
+.escf-picker-handle {
+	color: #a7aaad;
+	cursor: move;
+}
+
+.escf-picker:not([data-multiple="1"]) .escf-picker-handle {
+	display: none;
+}
+
+.escf-picker-text {
+	flex: 1 1 auto;
+	min-width: 0;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 2px 10px;
+	align-items: baseline;
+}
+
+.escf-picker-title {
+	font-weight: 600;
+}
+
+.escf-picker-meta {
+	color: #646970;
+	font-size: 12px;
+}
+
+.escf-picker-remove {
+	flex: 0 0 auto;
+	width: 24px;
+	height: 24px;
+	padding: 0;
+	border: 0;
+	border-radius: 50%;
+	background: none;
+	color: #8c8f94;
+	font-size: 18px;
+	line-height: 24px;
+	cursor: pointer;
+}
+
+.escf-picker-remove:hover {
+	background: #fcf0f1;
+	color: #b32d2e;
+}
+
+.escf-picker-note {
+	margin: 0 0 6px;
+	color: #b32d2e;
+}
+
+.escf-picker-input {
+	width: 100%;
+}
+
+.escf-picker-results {
+	margin: 4px 0 0;
+	padding: 0;
+	list-style: none;
+	max-height: 260px;
+	overflow-y: auto;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	background: #fff;
+}
+
+.escf-picker-results[hidden] {
+	display: none;
+}
+
+.escf-picker--search .escf-picker-results {
+	position: absolute;
+	left: 0;
+	right: 0;
+	z-index: 20;
+	box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.escf-picker-result,
+.escf-picker-empty,
+.escf-picker-more {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 2px 10px;
+	align-items: baseline;
+	margin: 0;
+	padding: 7px 10px;
+	border-bottom: 1px solid #f0f0f1;
+}
+
+.escf-picker-result {
+	cursor: pointer;
+}
+
+.escf-picker-result:hover {
+	background: #f0f6fc;
+}
+
+.escf-picker-result.is-chosen {
+	opacity: 0.5;
+	cursor: default;
+}
+
+.escf-picker-empty {
+	color: #646970;
+}
+
+/* Prepend / append around an input */
+
+.escf-input-group {
+	display: flex;
+	align-items: stretch;
+	max-width: 100%;
+}
+
+.escf-input-group input {
+	flex: 1 1 auto;
+	min-width: 0;
+}
+
+.escf-prepend,
+.escf-append {
+	display: inline-flex;
+	align-items: center;
+	padding: 0 12px;
+	background: #f0f0f1;
+	border: 1px solid #8c8f94;
+	color: #50575e;
+	white-space: nowrap;
+}
+
+.escf-prepend {
+	border-right: 0;
+	border-radius: 4px 0 0 4px;
+}
+
+.escf-append {
+	border-left: 0;
+	border-radius: 0 4px 4px 0;
+}
+
+.escf-input-group input:not(:first-child) {
+	border-top-left-radius: 0;
+	border-bottom-left-radius: 0;
+}
+
+.escf-input-group input:not(:last-child) {
+	border-top-right-radius: 0;
+	border-bottom-right-radius: 0;
+}
+
+/* Group and repeater layouts: block (default), table and row. */
+
+.escf-display-table > .escf-rows > .escf-row > .escf-row-body > .escf-fields,
+.escf-display-row > .escf-rows > .escf-row > .escf-row-body > .escf-fields,
+.escf-group.escf-display-table > .escf-fields,
+.escf-group.escf-display-row > .escf-fields {
+	flex-wrap: nowrap;
+	align-items: flex-start;
+}
+
+.escf-display-table > .escf-rows > .escf-row > .escf-row-body > .escf-fields > .escf-field,
+.escf-display-row > .escf-rows > .escf-row > .escf-row-body > .escf-fields > .escf-field,
+.escf-group.escf-display-table > .escf-fields > .escf-field,
+.escf-group.escf-display-row > .escf-fields > .escf-field {
+	/* Equal columns: a field's own width setting does not apply here. */
+	flex: 1 1 0 !important;
+	max-width: none !important;
+	min-width: 0;
+	overflow-wrap: anywhere;
+}
+
+.escf-display-table .escf-media-preview img,
+.escf-display-row .escf-media-preview img {
+	max-width: 100%;
+}
+
+.escf-display-table .escf-rows-field,
+.escf-display-row .escf-rows-field {
+	overflow-x: auto;
+}
+
+/* Table: labels are shown on the first row only, as column headings. */
+.escf-display-table > .escf-rows > .escf-row:not(:first-child) .escf-label {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip: rect(0 0 0 0);
+}
+
+/* Relationship: post type menu beside the search box */
+
+.escf-picker-search {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+}
+
+.escf-picker-search .escf-picker-type {
+	flex: 0 0 auto;
+	max-width: 180px;
+}
+
+.escf-picker-search .escf-picker-input {
+	flex: 1 1 180px;
+	width: auto;
+	min-width: 0;
+}
+
+.escf-picker-search .escf-picker-results {
+	flex: 1 1 100%;
+}
+
+/* Flexible content: a layout can lay its fields out as a row or a table */
+
+.escf-row--row > .escf-row-body > .escf-fields,
+.escf-row--table > .escf-row-body > .escf-fields {
+	flex-wrap: nowrap;
+	align-items: flex-start;
+}
+
+.escf-row--row > .escf-row-body > .escf-fields > .escf-field,
+.escf-row--table > .escf-row-body > .escf-fields > .escf-field {
+	flex: 1 1 0 !important;
+	max-width: none !important;
+	min-width: 0;
+}
+
+/* Taxonomy and relationship pickers: term menu and "Add term" row */
+
+.escf-picker-search .escf-picker-term {
+	flex: 0 0 auto;
+	max-width: 180px;
+}
+
+.escf-picker-create {
+	margin: 0;
+	padding: 7px 10px;
+	border-bottom: 1px solid #f0f0f1;
+}
+
+.escf-picker-create button {
+	font-weight: 600;
+}
+
+/* Date picker pop-up (jQuery UI ships no theme in the admin) */
+
+#ui-datepicker-div.escf-datepicker {
+	display: none;
+	z-index: 100200 !important;
+	width: 17em;
+	padding: 8px;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 6px;
+	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+	font-size: 13px;
+}
+
+#ui-datepicker-div.escf-datepicker .ui-datepicker-header {
+	position: relative;
+	padding: 4px 0 8px;
+	text-align: center;
+}
+
+#ui-datepicker-div.escf-datepicker .ui-datepicker-prev,
+#ui-datepicker-div.escf-datepicker .ui-datepicker-next {
+	position: absolute;
+	top: 4px;
+	cursor: pointer;
+	color: #2271b1;
+}
+
+#ui-datepicker-div.escf-datepicker .ui-datepicker-prev {
+	left: 4px;
+}
+
+#ui-datepicker-div.escf-datepicker .ui-datepicker-next {
+	right: 4px;
+}
+
+#ui-datepicker-div.escf-datepicker .ui-icon {
+	display: block;
+	overflow: hidden;
+	width: 16px;
+	height: 16px;
+	text-indent: -999px;
+}
+
+#ui-datepicker-div.escf-datepicker .ui-datepicker-prev .ui-icon::after {
+	content: "\2039";
+	display: block;
+	text-indent: 0;
+	font-size: 20px;
+	line-height: 14px;
+}
+
+#ui-datepicker-div.escf-datepicker .ui-datepicker-next .ui-icon::after {
+	content: "\203A";
+	display: block;
+	text-indent: 0;
+	font-size: 20px;
+	line-height: 14px;
+}
+
+#ui-datepicker-div.escf-datepicker .ui-datepicker-title select {
+	margin: 0 2px;
+	min-height: 26px;
+}
+
+#ui-datepicker-div.escf-datepicker table {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+#ui-datepicker-div.escf-datepicker th {
+	padding: 4px 0;
+	font-weight: 600;
+	color: #646970;
+}
+
+#ui-datepicker-div.escf-datepicker td {
+	padding: 1px;
+	text-align: center;
+}
+
+#ui-datepicker-div.escf-datepicker td a,
+#ui-datepicker-div.escf-datepicker td span {
+	display: block;
+	padding: 5px 0;
+	border-radius: 4px;
+	color: #1d2327;
+	text-decoration: none;
+}
+
+#ui-datepicker-div.escf-datepicker td a:hover {
+	background: #f0f6fc;
+}
+
+#ui-datepicker-div.escf-datepicker td.ui-datepicker-today a {
+	background: #f6f7f7;
+	font-weight: 600;
+}
+
+#ui-datepicker-div.escf-datepicker td .ui-state-active {
+	background: #2271b1;
+	color: #fff;
+}
+
+#ui-datepicker-div.escf-datepicker td.ui-state-disabled span {
+	color: #a7aaad;
+}
+
+.escf-date {
+	display: block;
+}
+
+/* Field group layout settings: label on the left, instructions below the field. */
+.escf-fields--labels-left > .escf-field:not(.escf-field--message):not(.escf-field--accordion) {
+	display: grid;
+	grid-template-columns: minmax(110px, 22%) minmax(0, 1fr);
+	column-gap: 16px;
+	align-items: start;
+}
+
+.escf-fields--labels-left > .escf-field > .escf-label {
+	grid-column: 1;
+	margin: 6px 0 0;
+}
+
+.escf-fields--labels-left > .escf-field > .description {
+	grid-column: 1;
+	grid-row: 2;
+}
+
+.escf-fields--labels-left > .escf-field > .escf-input {
+	grid-column: 2;
+	grid-row: 1 / span 3;
+}
+
+.escf-fields--labels-left > .escf-field > .escf-error {
+	grid-column: 2;
+}
+
+.escf-fields--instructions-below > .escf-field > .description {
+	margin: 4px 0 0;
+}
+
+.escf-fields--labels-left.escf-fields--instructions-below > .escf-field > .description,
+.escf-fields--labels-left.escf-fields--instructions-below > .escf-field > .escf-error {
+	grid-column: 2;
+	grid-row: 2;
+}
+
+/* Seamless style: the fields sit on the page with no box around them. */
+.postbox.escf-seamless {
+	border: 0;
+	background: transparent;
+	box-shadow: none;
+}
+
+.postbox.escf-seamless > .postbox-header,
+.postbox.escf-seamless > .hndle,
+.postbox.escf-seamless > .handlediv {
+	display: none;
+}
+
+.postbox.escf-seamless > .inside {
+	margin: 0;
+	padding: 0;
+}
+
+.escf-after-title {
+	margin-top: 20px;
+}
+
+.escf-after-title .postbox {
+	margin-bottom: 20px;
+}
+
+.escf-fields--labels-left.escf-fields--instructions-below > .escf-field > .escf-input {
+	grid-row: 1;
+}
+
+/* Image preview sizes. */
+.escf-preview-medium .escf-media-preview img {
+	max-width: 300px;
+}
+
+.escf-preview-large .escf-media-preview img {
+	max-width: 600px;
+}
+
+.escf-preview-full .escf-media-preview img {
+	max-width: 100%;
+}
+
+/* Button group laid out in a column. */
+.escf-button-group--vertical {
+	flex-direction: column;
+	align-items: stretch;
+}
+
+/* Checkbox extras. */
+.escf-toggle-all {
+	display: block;
+	padding-bottom: 4px;
+	margin-bottom: 4px;
+	border-bottom: 1px solid #dcdcde;
+}
+
+.escf-choices--horizontal .escf-toggle-all {
+	display: inline-block;
+	padding-bottom: 0;
+	margin-bottom: 0;
+	border-bottom: 0;
+	margin-right: 12px;
+}
+
+.escf-custom-add {
+	display: inline-flex;
+	gap: 6px;
+	margin-top: 6px;
+	align-items: center;
+}
+
+.escf-choices--vertical .escf-custom-add {
+	display: flex;
+}
+
+.escf-radio-other {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+}
+
+.escf-radio-other-text {
+	max-width: 220px;
+}
+
+/* True / false as a switch. */
+.escf-switch-wrap {
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	cursor: pointer;
+}
+
+.escf-switch-input {
+	position: absolute;
+	opacity: 0;
+	pointer-events: none;
+}
+
+.escf-switch-track {
+	position: relative;
+	display: inline-block;
+	width: 42px;
+	height: 24px;
+	border-radius: 12px;
+	background: #8c8f94;
+	transition: background .15s;
+	flex: none;
+}
+
+.escf-switch-knob {
+	position: absolute;
+	top: 3px;
+	left: 3px;
+	width: 18px;
+	height: 18px;
+	border-radius: 50%;
+	background: #fff;
+	transition: transform .15s;
+}
+
+.escf-switch-input:checked + .escf-switch-track {
+	background: #1d9e75;
+}
+
+.escf-switch-input:checked + .escf-switch-track .escf-switch-knob {
+	transform: translateX(18px);
+}
+
+.escf-switch-input:focus-visible + .escf-switch-track {
+	outline: 2px solid #6a0572;
+	outline-offset: 2px;
+}
+
+.escf-switch-state::after {
+	content: attr(data-off);
+	font-weight: 600;
+}
+
+.escf-switch-input:checked ~ .escf-switch-state::after {
+	content: attr(data-on);
+}
+
+/* Colour with opacity. */
+.escf-color-alpha {
+	display: inline-flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px;
+}
+
+.escf-alpha {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+}
+
+/* Date time and time with a display format. */
+.escf-datetime {
+	display: inline-flex;
+	gap: 8px;
+	flex-wrap: wrap;
+}
+
+.escf-timefmt {
+	display: block;
+}
+
+/* Stylised select. */
+.escf-ss {
+	position: relative;
+	max-width: 400px;
+}
+
+.escf-ss-box {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+	align-items: center;
+	min-height: 32px;
+	padding: 3px 8px;
+	border: 1px solid #8c8f94;
+	border-radius: 4px;
+	background: #fff;
+	cursor: pointer;
+	box-sizing: border-box;
+}
+
+.escf-ss-box:focus {
+	border-color: #fe4164;
+	outline: 1px solid #fe4164;
+}
+
+.escf-ss-placeholder {
+	color: #646970;
+}
+
+.escf-ss-tag {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	padding: 1px 8px;
+	background: #f6eaf7;
+	color: #50115a;
+	border-radius: 999px;
+}
+
+.escf-ss-tag.is-single {
+	background: transparent;
+	padding: 0;
+	color: inherit;
+}
+
+.escf-ss-x {
+	border: 0;
+	background: none;
+	cursor: pointer;
+	font-size: 16px;
+	line-height: 1;
+	color: #b32d2e;
+	padding: 0;
+}
+
+.escf-ss-drop {
+	position: absolute;
+	z-index: 20;
+	left: 0;
+	right: 0;
+	top: 100%;
+	margin-top: 2px;
+	background: #fff;
+	border: 1px solid #8c8f94;
+	border-radius: 4px;
+	box-shadow: 0 4px 14px rgba(0, 0, 0, .12);
+}
+
+.escf-ss-drop[hidden] {
+	display: none;
+}
+
+.escf-ss-search {
+	width: calc(100% - 16px);
+	margin: 8px;
+}
+
+.escf-ss-list {
+	max-height: 220px;
+	overflow: auto;
+	margin: 0;
+	padding: 0 0 4px;
+	list-style: none;
+}
+
+.escf-ss-list li {
+	margin: 0;
+	padding: 6px 12px;
+	cursor: pointer;
+}
+
+.escf-ss-list li:hover {
+	background: #f6eaf7;
+}
+
+.escf-ss-list li.is-selected {
+	font-weight: 600;
+	color: #fe4164;
+}
+
+.escf-ss-list li.escf-ss-empty {
+	cursor: default;
+	color: #646970;
+}
+
+.escf-ss-list li.escf-ss-empty:hover {
+	background: none;
+}
+
+/* Tabs down the left. */
+.escf-fields:has(> .escf-tabs-nav--left) {
+	display: grid;
+	grid-template-columns: 170px minmax(0, 1fr);
+	column-gap: 20px;
+	align-items: start;
+}
+
+.escf-tabs-nav--left {
+	grid-column: 1;
+	grid-row: 1 / span 200;
+	flex-direction: column;
+	border-bottom: 0;
+	border-right: 1px solid #dcdcde;
+}
+
+.escf-fields:has(> .escf-tabs-nav--left) > .escf-field {
+	grid-column: 2;
+	justify-self: stretch;
+}
+
+.escf-tabs-nav--left .escf-tab-button {
+	text-align: left;
+	margin: 0 0 2px;
+	border-radius: 4px 0 0 4px;
+}
+
+/* Clone layouts. */
+.escf-clone--table > .escf-fields {
+	flex-wrap: nowrap;
+	gap: 0 8px;
+}
+
+.escf-clone--table > .escf-fields > .escf-field {
+	flex: 1 1 0;
+	min-width: 0;
+}
+
+/* Repeater: row titles and pages. */
+.escf-row-summary {
+	display: none;
+	font-weight: 400;
+	color: #646970;
+}
+
+.escf-row.is-collapsed .escf-row-summary {
+	display: inline;
+}
+
+.escf-row-paged-out {
+	display: none !important;
+}
+
+.escf-rows-pager {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	margin: 8px 0;
+}
+
+/* Relationship thumbnails. */
+.escf-picker-thumb {
+	width: 40px;
+	height: 40px;
+	object-fit: cover;
+	border-radius: 3px;
+	flex: none;
+	margin-right: 8px;
+}
+
+/* Rich text that starts when clicked. */
+.escf-editor-hint {
+	margin-top: 4px;
+}
